@@ -29,7 +29,7 @@ PCA on the 240-level width-function representation yielded:
 - **PC1 + PC2 = 93.24%**
 - **PC1–PC5 = 99.14%**
 
-The public repository contains the verified explained-variance table and sample-count metadata. Full contour vectors and the full 225 × 240 width-profile matrix are intentionally not part of this lightweight public release.
+The interactive demo includes 223 measured width profiles with 240 levels each, after two documented exclusions from the 225-source collection. The original 300-point contour vectors and the two excluded profiles are not included. The demo uses a separate shape-only PCA; its variance figures must not be conflated with the 225-sample research PCA reported above.
 
 ### 2. Leakage-aware predictive modeling
 
@@ -84,6 +84,10 @@ The lower mean rule distance under guidance was **not statistically significant*
 
 Only condition-level aggregate results are released here. Participant-level logs and decision trajectories are withheld.
 
+## Interactive ceramic morphospace
+
+[Open the interactive demo](demo/ceramic-morphospace/index.html). Select **Explore / edit** to choose real samples, edit profiles, interpolate, compare, and export CSV. The source and 223 × 240 width profiles are in [`demo/ceramic-morphospace/`](demo/ceramic-morphospace/). The 3D view is a rotational reconstruction with illustrative interior thickness, not a 3D scan. The animation is a scripted demonstration, not an experimental recording. Saved comparisons remain in the current session.
+
 ## What is public
 
 ```text
@@ -114,7 +118,7 @@ scripts/
   inspect_pca_variance.py
 ```
 
-This is intentionally a **compact public release**, not a dump of every intermediate research file.
+The repository includes the complete 223-profile demo dataset alongside the existing aggregate research outputs; it does not include every intermediate research file.
 
 ## Verify the public release
 

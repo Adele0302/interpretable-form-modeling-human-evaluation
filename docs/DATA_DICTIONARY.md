@@ -1,6 +1,6 @@
 # Data Dictionary
 
-This repository is a compact public release. It contains audited study metadata and aggregate result tables, not raw participant records or the complete contour/width matrices.
+The repository contains audited study metadata, aggregate results, and 223 measured demo width profiles; raw participant records and the original 300-point contours are not included.
 
 ## data/geometry/sample_counts.csv
 
@@ -17,7 +17,14 @@ This repository is a compact public release. It contains audited study metadata 
 - `cumulative_explained_variance_ratio`: cumulative ratio.
 - `cumulative_explained_variance_percent`: cumulative percentage.
 
-The full 225 × 240 width-profile matrix is not included in this lightweight release.
+The demo releases 223 × 240 profiles, excluding Ancient_094 and Ancient_100; it does not contain the two excluded profiles. Demo PCA differs from the 225-sample research PCA above.
+
+## demo/ceramic-morphospace/evidence/empirical_width_profiles_223.csv
+
+- `sample_id`: profile identifier; `group`: Ancient or Modern.
+- `w0`–`w239`: normalized widths at 240 evenly spaced normalized heights from 0.02 through 0.98.
+- `05_duplicate_exclusions.csv` records the two excluded source IDs and reasons.
+- `src/data.json` contains the same 223 profiles and demo model parameters, including PCA projection data.
 
 ## data/ratings/rating_qc_summary.csv
 

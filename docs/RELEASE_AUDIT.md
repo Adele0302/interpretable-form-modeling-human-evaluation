@@ -17,12 +17,12 @@ Before preparing the compact public release, the underlying research package was
 
 ## Public-package policy
 
-The GitHub release intentionally exposes compact metadata and aggregate outputs rather than the complete source package.
+The release now also contains the 223 × 240 measured demo width profiles, demo PCA parameters, and the two documented exclusion records. The 225-sample research PCA and the separate demo PCA use different source sets.
 
 Excluded from the public repository are:
 
 - original source images;
-- full contour and width matrices;
+- original 300-point contour vectors and the two excluded width profiles;
 - raw questionnaires;
 - raw individual 2AFC rows;
 - 18-person participant-level interaction data;

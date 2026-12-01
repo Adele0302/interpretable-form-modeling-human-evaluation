@@ -4,6 +4,7 @@ This repository follows a **data-minimization** approach for human-subject resea
 
 ## Publicly released
 
+- 223 measured width profiles (240 levels each), demo PCA parameters, and two documented exclusions;
 - audited sample-count and representation metadata;
 - PCA explained-variance summaries;
 - aggregate human-rating QC counts;
@@ -23,7 +24,7 @@ This repository follows a **data-minimization** approach for human-subject resea
 - private mapping keys;
 - SQLite databases created during data collection;
 - original source images whose redistribution rights are not established;
-- complete contour/width matrices in this lightweight repository;
+- original 300-point contour vectors and the two excluded width profiles;
 - synthetic/test participant data presented as if they were empirical findings.
 
 The absence of participant-level data is intentional. Transparency is provided through methods, audited study metadata, aggregate statistical outputs, and executable verification checks without unnecessarily disclosing human-subject records.

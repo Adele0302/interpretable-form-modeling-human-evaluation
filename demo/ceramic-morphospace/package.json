@@ -1,0 +1,14 @@
+{
+  "name": "ceramic-morphospace-film",
+  "private": true,
+  "version": "3.0.0",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --minify --outfile=app.js"
+  },
+  "dependencies": {
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

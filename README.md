@@ -86,7 +86,7 @@ Only condition-level aggregate results are released here. Participant-level logs
 
 ## Interactive ceramic morphospace
 
-[Open the interactive demo](demo/ceramic-morphospace/index.html). Select **Explore / edit** to choose real samples, edit profiles, interpolate, compare, and export CSV. The source and 223 × 240 width profiles are in [`demo/ceramic-morphospace/`](demo/ceramic-morphospace/). The 3D view is a rotational reconstruction with illustrative interior thickness, not a 3D scan. The animation is a scripted demonstration, not an experimental recording. Saved comparisons remain in the current session.
+[Open the interactive demo](demo/ceramic-morphospace/index.html). Choose real samples directly, edit profiles, interpolate, compare, and export CSV. The source and 223 × 240 width profiles are in [`demo/ceramic-morphospace/`](demo/ceramic-morphospace/). The 3D view is a rotational reconstruction with illustrative interior thickness, not a 3D scan. Saved comparisons remain in the current session.
 
 ## What is public
 
